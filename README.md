@@ -44,6 +44,10 @@ $ brew install --cask <cask>
 
 ### Casks
 
+- **[Cornucopia Sound System II](https://github.com/mickeyl/CornucopiaSoundSystem)** (`cornucopia-sound-system`):
+  Amiga-style tracker with sample and wavetable instruments, classic module import
+  and Komplete Kontrol/MASCHINE integration. For Apple Silicon and macOS 26 or later.
+
 - **[Blink1Bar][10]** (`blink1bar`):
   Native macOS 26 menu-bar app for driving a ThingM blink(1).
 - **[LSAudio for macOS][9]** (`lsaudio-menubar`):
