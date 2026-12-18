@@ -1,6 +1,6 @@
 cask "lsusd-menubar" do
-  version "2.1.3"
-  sha256 "f6105ba4ce6c15ed099429eb56d601c14733435791348da1e5e789bcface5afc"
+  version "2.1.4"
+  sha256 "b9f9c71cf433e6d843072397c60ff6c3b1a14c2bcc9fdd467b2f651830c70ab1"
 
   url "https://github.com/mickeyl/lsusd/releases/download/macos-v#{version}/LSUSD-#{version}-macOS.zip"
   name "LSUSD"
