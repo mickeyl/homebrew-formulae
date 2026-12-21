@@ -44,6 +44,9 @@ $ brew install --cask <cask>
 
 ### Casks
 
+- **[Full Bucket Downloader](https://github.com/mickeyl/FullBucket)** (`fullbucket`):
+  Install and update Full Bucket Music plug-ins on Intel and Apple silicon Macs running macOS 14 or later.
+
 - **[Cornucopia Sound System II](https://github.com/mickeyl/CornucopiaSoundSystem)** (`cornucopia-sound-system`):
   Amiga-style tracker with sample and wavetable instruments, classic module import
   and Komplete Kontrol/MASCHINE integration. For Apple Silicon and macOS 26 or later.
