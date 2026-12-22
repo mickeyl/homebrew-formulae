@@ -1,6 +1,6 @@
 cask "fullbucket" do
-  version "0.9.1"
-  sha256 "6b32ad097c538b60b6ed22a837f84603e1b3615de72d3eddda3d99644b91a07a"
+  version "1.0.0"
+  sha256 "70c3bbeb6958761ecd7ae162e886200ea810b152712d73cd0cae876722b50890"
 
   url "https://github.com/mickeyl/FullBucket/releases/download/v#{version}/FullBucketDownloader-#{version}.zip"
   name "Full Bucket Downloader"
