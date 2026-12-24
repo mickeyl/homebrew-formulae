@@ -2,9 +2,15 @@
 
 ```terminal
 $ brew tap mickeyl/formulae
+$ brew trust mickeyl/formulae
 $ brew install <formula>
 $ brew install --cask <cask>
 ```
+
+Homebrew loads packages from third-party taps only after you trust them. To trust
+a single package instead of the whole tap, use
+`brew trust --formula mickeyl/formulae/<formula>` or
+`brew trust --cask mickeyl/formulae/<cask>`.
 
 ## Currently On Tap
 
