@@ -51,6 +51,10 @@ $ brew install --cask <cask>
   Amiga-style tracker with sample and wavetable instruments, classic module import
   and Komplete Kontrol/MASCHINE integration. For Apple Silicon and macOS 26 or later.
 
+- **[Bildfang][17]** (`bildfang`):
+  Minimal screen recorder with system audio for an area, a display or several
+  windows side by side. Installs the `mrecord` CLI. For Apple silicon and
+  macOS 15 or later.
 - **[Blink1Bar][10]** (`blink1bar`):
   Native macOS 26 menu-bar app for driving a ThingM blink(1).
 - **[LSAudio for macOS][9]** (`lsaudio-menubar`):
@@ -97,3 +101,4 @@ mickeyl ([@mickeyl](https://twitter.com/DrMickeyLauer))
 [15]: https://github.com/mickeyl/mickeycom
 
 [16]: https://www.cansole.dev/studio/
+[17]: https://github.com/mickeyl/mrecord
