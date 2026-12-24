@@ -1,6 +1,6 @@
 cask "bildfang" do
-  version "1.0.1"
-  sha256 "927d550b73030e7061a0186bc2ede14555cd96a170a09f7413289124f135f81f"
+  version "1.1.0"
+  sha256 "36e9e595d7c42b00ef9eae5ebdb7286529d0f87913a195f2240246ad64c2d8fa"
 
   url "https://github.com/mickeyl/mrecord/releases/download/v#{version}/Bildfang-#{version}-macOS.zip"
   name "Bildfang"
